@@ -1,0 +1,33 @@
+.theme-toggle {
+  position: fixed;
+  top: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--window-bg);
+  border: 2px solid var(--olive);
+  border-radius: 20px;
+  padding: 0.35rem 0.85rem;
+  cursor: pointer;
+  box-shadow: 3px 3px 0px var(--olive-dark);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.3s ease;
+  z-index: 200;
+}
+
+.theme-toggle:hover {
+  transform: translateX(-50%) translate(-1px, -1px);
+  box-shadow: 4px 4px 0px var(--olive-dark);
+}
+
+.theme-toggle__icon {
+  font-size: 0.9rem;
+}
+
+.theme-toggle__label {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--text);
+  letter-spacing: 0.05em;
+}

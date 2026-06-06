@@ -1,0 +1,50 @@
+.window-frame {
+  background: var(--window-bg);
+  border: 2px solid var(--olive);
+  border-radius: 8px;
+  box-shadow: 6px 6px 0px var(--olive-dark);
+  overflow: hidden;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.window-frame__titlebar {
+  background: var(--olive);
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.window-frame__title {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--window-bg);
+  letter-spacing: 0.05em;
+}
+
+.window-frame__controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.window-frame__btn {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.55rem;
+  cursor: default;
+}
+
+.window-frame__btn--close {
+  background: #e06c6c;
+  color: #7a0000;
+}
+
+.window-frame__body {
+  padding: 2rem;
+}

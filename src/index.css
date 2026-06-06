@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f5f0e8;
+  --grid: #d6cebc;
+  --olive: #6b7c5c;
+  --olive-dark: #4a5a3e;
+  --text: #2c2c2c;
+  --text-muted: #6b6b6b;
+  --window-bg: #faf7f0;
+  --window-border: #6b7c5c;
+  --font-display: 'Special Elite', cursive;
+  --font-body: 'Courier Prime', monospace;
+}
+
+body {
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 30px 30px;
+  font-family: var(--font-body);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* Dark theme */
+[data-theme='dark'] {
+  --bg: #1a1a18;
+  --grid: #2a2a27;
+  --olive: #8a9e78;
+  --olive-dark: #6b7c5c;
+  --text: #e8e4d8;
+  --text-muted: #9a9585;
+  --window-bg: #222220;
+  --window-border: #8a9e78;
+}

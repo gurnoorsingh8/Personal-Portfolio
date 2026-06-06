@@ -1,0 +1,76 @@
+.skills {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 0;
+}
+
+/* ── Fade in ── */
+.skills__content {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.skills__content--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Heading ── */
+.skills__heading {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--olive);
+  margin-bottom: 1.75rem;
+}
+
+/* ── Grid ── */
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 2rem;
+}
+
+/* ── Group ── */
+.skills__group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.skills__category {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--olive);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-bottom: 1px solid var(--olive);
+  padding-bottom: 0.4rem;
+}
+
+/* ── Badges ── */
+.skills__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.skills__badge {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  color: var(--olive-dark);
+  background: var(--bg);
+  border: 1.5px solid var(--olive);
+  border-radius: 4px;
+  padding: 0.45rem 0.75rem;
+  box-shadow: 2px 2px 0px var(--olive-dark);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.skills__badge:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px var(--olive-dark);
+}

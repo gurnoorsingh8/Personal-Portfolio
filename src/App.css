@@ -1,0 +1,13 @@
+.app {
+  display: flex;
+  min-height: 100vh;
+  position: relative;
+}
+
+.main-content {
+  flex: 1;
+  margin: 0 140px;
+  padding: 2rem;
+  min-height: 100vh;
+  padding-bottom: 80px;
+}

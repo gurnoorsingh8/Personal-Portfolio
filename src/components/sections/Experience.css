@@ -1,0 +1,128 @@
+.experience {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 0;
+}
+
+/* ── Fade in ── */
+.experience__content {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.experience__content--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Heading ── */
+.experience__heading {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--olive);
+  margin-bottom: 2rem;
+}
+
+/* ── Timeline container ── */
+.experience__timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.experience__timeline::before {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: var(--olive);
+}
+
+/* ── Each entry ── */
+.experience__entry {
+  position: relative;
+  padding-bottom: 2.5rem;
+}
+
+.experience__entry:last-child {
+  padding-bottom: 0;
+}
+
+/* ── Dot — explicit element, no overlap ── */
+.experience__dot {
+  position: absolute;
+  left: -2rem;
+  top: 8px;
+  width: 12px;
+  height: 12px;
+  background: var(--window-bg);
+  border: 2px solid var(--olive);
+  border-radius: 50%;
+}
+
+/* ── Header row ── */
+.experience__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.experience__header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.experience__role {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--olive-dark);
+}
+
+.experience__company {
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.experience__duration {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-style: italic;
+  white-space: nowrap;
+  padding-top: 0.2rem;
+}
+
+/* ── Bullet list ── */
+.experience__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.experience__list-item {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  padding-left: 1.1rem;
+  position: relative;
+}
+
+.experience__list-item::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--olive);
+}

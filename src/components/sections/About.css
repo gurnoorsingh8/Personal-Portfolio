@@ -1,0 +1,114 @@
+.about {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 0 56px 0;
+}
+
+/* ── Fade-in animation ── */
+.about__content {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 2.5rem;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.about__content--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Photo column ── */
+.about__photo-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.about__photo-wrapper {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 3px solid var(--olive);
+  box-shadow: 4px 4px 0px var(--olive-dark);
+  overflow: hidden;
+}
+
+.about__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.about__name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--olive-dark);
+  margin-top: 0.5rem;
+}
+
+.about__role {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: var(--text);
+}
+
+.about__company {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* ── Text column ── */
+.about__text-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.about__heading {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--olive);
+  margin-bottom: 0.25rem;
+}
+
+.about__bio {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* ── Education ── */
+.about__edu {
+  margin-top: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: var(--bg);
+  border-left: 3px solid var(--olive);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.about__edu-label {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--olive);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.about__edu-value {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  color: var(--text);
+  line-height: 1.5;
+}
